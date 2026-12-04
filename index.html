@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -619,6 +618,179 @@
             transform: translateX(-50%) translateY(0);
             opacity: 1;
         }
+
+        /* --- STYLES TAMBAHAN UNTUK CAPAIAN, STUDI KASUS & PROYEK --- */
+        #capaian {
+            background: var(--gradient-light);
+            padding: 4.5rem 0;
+        }
+        .cpmk-card {
+            background: #fff;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+            border-left: 5px solid var(--primary-color);
+            margin-bottom: 1.5rem;
+        }
+        .sub-cpmk-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        .sub-cpmk-item {
+            background: #fff;
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border-top: 4px solid var(--accent-color);
+        }
+        .sub-cpmk-item .badge-kode {
+            display: inline-block;
+            background: rgba(0, 123, 255, 0.12);
+            color: var(--primary-color);
+            font-weight: 700;
+            font-size: 0.85rem;
+            padding: 0.25rem 0.7rem;
+            border-radius: 20px;
+            margin-bottom: 0.7rem;
+        }
+
+        #studi-kasus {
+            background: #fff;
+            padding: 4.5rem 0;
+        }
+        .case-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+        .case-tab-btn {
+            background: var(--light-color);
+            border: 2px solid #dee2e6;
+            color: var(--dark-color);
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            font-family: var(--font-body);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .case-tab-btn.active, .case-tab-btn:hover {
+            background: var(--primary-color);
+            border-color: var(--primary-color);
+            color: #fff;
+        }
+        .case-panel {
+            display: none;
+            background: var(--light-color);
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+        .case-panel.active {
+            display: block;
+            animation: fadeIn 0.4s ease;
+        }
+        .prompt-box {
+            background: #fff;
+            border-radius: 10px;
+            padding: 1.2rem 1.5rem;
+            margin-top: 1rem;
+            border-left: 4px solid var(--accent-color);
+        }
+        .prompt-box label {
+            display: block;
+            font-weight: 600;
+            color: var(--dark-color);
+            margin-bottom: 0.5rem;
+        }
+        .prompt-box textarea {
+            width: 100%;
+            min-height: 85px;
+            padding: 0.75rem;
+            border: 1px solid #ced4da;
+            border-radius: 8px;
+            font-family: var(--font-body);
+            font-size: 0.95rem;
+            resize: vertical;
+        }
+        .prompt-box textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+
+        #proyek {
+            background: var(--gradient-light);
+            padding: 4.5rem 0;
+        }
+        .pjbl-steps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 1.25rem;
+            margin: 1.5rem 0 2rem 0;
+        }
+        .pjbl-step-card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 1.4rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border-bottom: 4px solid var(--primary-color);
+        }
+        .step-num {
+            display: inline-block;
+            background: var(--primary-color);
+            color: #fff;
+            font-weight: 700;
+            font-size: 0.8rem;
+            padding: 0.2rem 0.65rem;
+            border-radius: 20px;
+            margin-bottom: 0.6rem;
+        }
+        .submission-box {
+            background: #fff;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+        }
+        .form-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+        .form-group {
+            margin-bottom: 1rem;
+        }
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+            font-size: 0.95rem;
+        }
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 0.7rem 0.9rem;
+            border: 1px solid #ced4da;
+            border-radius: 8px;
+            font-family: var(--font-body);
+            font-size: 0.95rem;
+        }
+        .submission-list {
+            margin-top: 1.5rem;
+            display: grid;
+            gap: 0.9rem;
+        }
+        .submission-item {
+            background: var(--light-color);
+            border-left: 4px solid var(--success-color);
+            padding: 1rem 1.2rem;
+            border-radius: 8px;
+        }
+
         .modal {
             display: none;
             position: fixed;
@@ -1006,8 +1178,8 @@
         }
         @media (max-width: 768px) {
             .navbar .container { flex-direction: column; }
-            .navbar .nav-links { margin-top: 1rem; }
-            .navbar .nav-links a { margin: 0 0.75rem; }
+            .navbar .nav-links { margin-top: 1rem; flex-wrap: wrap; justify-content: center; }
+            .navbar .nav-links a { margin: 0.25rem 0.6rem; }
             section { padding: 3rem 0; }
             #beranda { padding-top: 150px; }
             #kuis { padding-top: 8rem; }
@@ -1028,7 +1200,8 @@
             .navbar .nav-links { 
                 margin-top: 0.5rem; 
                 display: flex; 
-                gap: 10px; 
+                flex-wrap: wrap;
+                gap: 8px 10px; 
                 font-size: 0.8rem;
                 justify-content: center;
             }
@@ -1084,10 +1257,13 @@
             <a href="#beranda" class="logo"><i class="fas fa-leaf"></i> EcoLearn</a>
             <nav class="nav-links">
                 <a href="#beranda">Beranda</a>
+                <a href="#capaian">Capaian</a>
                 <a href="#pendahuluan">Pendahuluan</a>
                 <a href="#materi">Materi</a>
+                <a href="#studi-kasus">Studi Kasus</a>
+                <a href="#proyek">Proyek</a>
                 <a href="#kuis">Kuis</a>
-		<a href="#referensi">Referensi</a>
+                <a href="#referensi">Referensi</a>
             </nav>
         </div>
     </header>
@@ -1109,6 +1285,33 @@
                 </div>
                 <div class="hero-image">
                     <img src="https://z-cdn-media.chatglm.cn/files/8f53e604-0df5-4468-a683-28480dcac7e1_pasted_image_1763547528147.png?auth_key=1863547615-4f65cdf139eb4c16acabcc84bd9bd4df-0-546ba3b9935bfa8d27638672f2a07882" alt="Sustainability Living Diagram">
+                </div>
+            </div>
+        </section>
+
+        <section id="capaian">
+            <div class="container">
+                <h2 class="section-title hidden" style="text-align: center;">Capaian &amp; Tujuan Pembelajaran</h2>
+                <div class="cpmk-card hidden">
+                    <h3 style="color: var(--primary-color); margin-bottom: 0.6rem;"><i class="fas fa-bullseye"></i> Capaian Pembelajaran Mata Kuliah (CPMK)</h3>
+                    <p style="text-align: justify; margin-bottom: 0;">Mahasiswa mampu menganalisis prinsip dan praktik kegiatan ekonomi berkelanjutan (produksi, distribusi, dan konsumsi) melalui keseimbangan pilar ekonomi, sosial, dan lingkungan, serta merancang solusi berbasis ekonomi sirkular dan kearifan lokal di wilayah Metro dan Provinsi Lampung.</p>
+                </div>
+                <div class="sub-cpmk-grid">
+                    <div class="sub-cpmk-item hidden">
+                        <span class="badge-kode">Sub-CPMK 1</span>
+                        <h4>Produksi Berkelanjutan</h4>
+                        <p style="font-size: 0.95rem; text-align: justify;">Mengevaluasi penerapan faktor produksi dan ekonomi sirkular pada praktik lokal seperti kopi <em>agroforestry</em> Lampung Barat, pengolahan limbah tapioka, dan daur ulang limbah.</p>
+                    </div>
+                    <div class="sub-cpmk-item hidden">
+                        <span class="badge-kode">Sub-CPMK 2</span>
+                        <h4>Distribusi &amp; Rantai Pasok Hijau</h4>
+                        <p style="font-size: 0.95rem; text-align: justify;">Menganalisis efisiensi rantai pasok pendek, kemasan biodegradable, dan logistik hijau seperti pada pasar komunitas/kuliner lokal di Kota Metro.</p>
+                    </div>
+                    <div class="sub-cpmk-item hidden">
+                        <span class="badge-kode">Sub-CPMK 3</span>
+                        <h4>Konsumsi &amp; Proyek Lokal</h4>
+                        <p style="font-size: 0.95rem; text-align: justify;">Merancang dan mengomunikasikan proyek solusi ekonomi-lingkungan berbasis observasi lapangan di sekitar Metro/Lampung melalui pemilahan sampah, budidaya maggot, dan pengurangan plastik.</p>
+                    </div>
                 </div>
             </div>
         </section>
@@ -1308,7 +1511,7 @@
                             </div>
                             <div class="list-item">
                                 <div class="list-item-title">Faktor Kewirausahaan</div>
-                                <p class="list-item-description">Faktor keahlian berfungsi untuk mengontrol dan memastikan faktor-faktor produksi berjalan dengan baik dan menghasilkan produksi yang maksimal. Faktor produksi alam, tenaga kerja dan modal yang ada tidak akan maksimal jika perusahaan tidak memiliki faktor keahlian yang mampu mengelola semua hal tersebut.</p>
+                                <p class="list-item-description">Faktor keahlian berfungsi untuk mengontrol dan memastikan faktor-faktor produksi berjalan dengan baik dan menghasilkan produksi yang maksimal. Faktor produksi alam, tenaga kerja, dan modal yang ada tidak akan maksimal jika perusahaan tidak memiliki faktor keahlian yang mampu mengelola semua hal tersebut.</p>
                             </div>
                         </div>
                     </div>
@@ -1592,6 +1795,138 @@
                 </div>
             </div>
         </div>
+
+        <section id="studi-kasus">
+            <div class="container">
+                <h2 class="section-title hidden" style="text-align: center;">Studi Kasus Ekonomi-Lingkungan Lokal</h2>
+                <p style="text-align: center; max-width: 780px; margin: 0 auto 2rem auto; color: var(--secondary-color);">Analisis permasalahan nyata di sekitar Lampung dan Kota Metro menggunakan kerangka berpikir kritis.</p>
+
+                <div class="case-tabs">
+                    <button class="case-tab-btn active" onclick="openCaseTab(event, 'kasus-1')">Studi Kasus 1: Limbah Tapioka Lampung</button>
+                    <button class="case-tab-btn" onclick="openCaseTab(event, 'kasus-2')">Studi Kasus 2: Ekonomi Kreatif &amp; Sampah Pasar Kota Metro</button>
+                </div>
+
+                <div id="kasus-1" class="case-panel active">
+                    <h3 style="color: var(--primary-color);">Studi Kasus 1: Pengelolaan Limbah Agroindustri Singkong (Tapioka) di Lampung</h3>
+                    <p style="text-align: justify;">Provinsi Lampung merupakan salah satu sentra produksi singkong dan industri tepung tapioka terbesar di Indonesia. Aktivitas agroindustri ini memberikan kontribusi signifikan terhadap penyerapan tenaga kerja lokal dan pertumbuhan ekonomi daerah. Namun di sisi lain, proses pengolahan singkong menghasilkan limbah cair dengan kandungan bahan organik tinggi (BOD/COD) serta limbah padat (<em>onggok</em>) dalam jumlah besar. Di beberapa wilayah sekitar aliran sungai di Lampung dan Kota Metro, pembuangan limbah cair yang belum terolah optimal kerap menimbulkan bau tidak sedap, mencemari air sumur warga, dan mengancam ekosistem perairan. Sementara itu, pelaku UMKM/industri skala kecil mengeluhkan tingginya biaya investasi pembangunan Instalasi Pengolahan Air Limbah (IPAL) modern.</p>
+
+                    <h4 style="margin-top: 1.5rem;">Pertanyaan Pemantik Analisis Kritis</h4>
+
+                    <div class="prompt-box">
+                        <label for="k1-q1">1. Interpretasi &amp; Analisis: Identifikasilah konflik kepentingan antara pilar ekonomi, sosial, dan lingkungan yang terjadi pada kasus agroindustri singkong di Lampung tersebut!</label>
+                        <textarea id="k1-q1" placeholder="Tulis analisis konflik kepentingan ekonomi, sosial, dan lingkungan di sini..."></textarea>
+                    </div>
+                    <div class="prompt-box">
+                        <label for="k1-q2">2. Evaluasi Dampak: Evaluasilah dampak jangka panjang terhadap pembangunan ekonomi daerah apabila aktivitas produksi tetap berjalan tanpa pengelolaan limbah yang memadai!</label>
+                        <textarea id="k1-q2" placeholder="Tulis evaluasi dampak jangka panjang terhadap ekonomi daerah..."></textarea>
+                    </div>
+                    <div class="prompt-box">
+                        <label for="k1-q3">3. Identifikasi Asumsi: Asumsi apa yang perlu diuji sebelum mewajibkan seluruh pelaku usaha kecil membangun IPAL berbiaya mahal?</label>
+                        <textarea id="k1-q3" placeholder="Tulis asumsi yang perlu diuji pada UMKM/usaha skala kecil..."></textarea>
+                    </div>
+                    <div class="prompt-box">
+                        <label for="k1-q4">4. Inferensi &amp; Solusi: Rumuskan alternatif solusi berbasis ekonomi sirkular (misalnya pemanfaatan onggok untuk pakan ternak fermentasi atau biogas) yang menguntungkan secara finansial sekaligus ramah lingkungan!</label>
+                        <textarea id="k1-q4" placeholder="Rumuskan solusi ekonomi sirkular yang aplikatif..."></textarea>
+                    </div>
+                    <div style="margin-top: 1.2rem; display: flex; gap: 1rem; align-items: center; flex-wrap: wrap;">
+                        <button type="button" class="btn btn-primary" onclick="saveCaseNotes('kasus-1', ['k1-q1','k1-q2','k1-q3','k1-q4'], 'status-k1')">Simpan Catatan Analisis</button>
+                        <span id="status-k1" style="font-size: 0.9rem; color: var(--success-color); font-weight: 600;"></span>
+                    </div>
+                </div>
+
+                <div id="kasus-2" class="case-panel">
+                    <h3 style="color: var(--primary-color);">Studi Kasus 2: Keberlanjutan Ekonomi Kreatif dan Pengelolaan Sampah di Pasar Tradisional/Wisata Kota Metro</h3>
+                    <p style="text-align: justify;">Pasar kuliner berbasis komunitas seperti Pasar Yosomulyo Pelangi (Payungi) serta pusat perdagangan di Kota Metro berhasil menggerakkan ekonomi warga lokal melalui pemberdayaan UMKM kuliner, kerajinan, dan wisata edukasi. Meskipun demikian, meningkatnya kunjungan wisatawan dan transaksi harian turut memicu lonjakan timbulan sampah kemasan makanan sekali pakai dan sisa organik. Jika tidak dikelola melalui rantai pasok hijau (<em>green supply chain</em>) dan kesadaran konsumsi berkelanjutan, daya tarik wisata dan kebersihan lingkungan kota berisiko menurun dalam jangka panjang.</p>
+
+                    <h4 style="margin-top: 1.5rem;">Pertanyaan Pemantik Analisis Kritis</h4>
+
+                    <div class="prompt-box">
+                        <label for="k2-q1">1. Analisis Faktor: Faktor internal dan eksternal apa saja yang menyebabkan produsen maupun konsumen masih bergantung pada kemasan sekali pakai di pusat kuliner lokal?</label>
+                        <textarea id="k2-q1" placeholder="Identifikasi faktor internal dan eksternal produsen & konsumen..."></textarea>
+                    </div>
+                    <div class="prompt-box">
+                        <label for="k2-q2">2. Evaluasi Alternatif: Bandingkan efektivitas penerapan kemasan biodegradable lokal (seperti daun pisang/anyaman bambu) dibandingkan plastik konvensional dari sisi biaya produksi dan daya tarik wisata!</label>
+                        <textarea id="k2-q2" placeholder="Bandingkan kemasan biodegradable lokal vs plastik konvensional..."></textarea>
+                    </div>
+                    <div class="prompt-box">
+                        <label for="k2-q3">3. Perumusan Strategi: Rancanglah skema kolaborasi antara pengelola pasar, pedagang UMKM, dan komunitas pengelola sampah (seperti bank sampah atau budidaya maggot di Kota Metro) untuk mewujudkan wisata kuliner zero-waste!</label>
+                        <textarea id="k2-q3" placeholder="Rancang skema kolaborasi pengelola pasar, UMKM, dan komunitas sampah..."></textarea>
+                    </div>
+                    <div style="margin-top: 1.2rem; display: flex; gap: 1rem; align-items: center; flex-wrap: wrap;">
+                        <button type="button" class="btn btn-primary" onclick="saveCaseNotes('kasus-2', ['k2-q1','k2-q2','k2-q3'], 'status-k2')">Simpan Catatan Analisis</button>
+                        <span id="status-k2" style="font-size: 0.9rem; color: var(--success-color); font-weight: 600;"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="proyek">
+            <div class="container">
+                <h2 class="section-title hidden" style="text-align: center;">Penugasan Berbasis Proyek Lokal (Project-Based Learning)</h2>
+                <div class="cpmk-card hidden">
+                    <h3 style="color: var(--primary-color); margin-bottom: 0.5rem;"><i class="fas fa-project-diagram"></i> Deskripsi Tugas Proyek</h3>
+                    <p style="text-align: justify; margin-bottom: 0;">Mahasiswa secara berkelompok (<strong>3–4 orang</strong>) ditugaskan untuk mengobservasi satu permasalahan aktivitas ekonomi (produksi, distribusi, atau konsumsi) di lingkungan sekitar tempat tinggal (<strong>Kota Metro / Provinsi Lampung</strong>) dan merancang proyek solusi ekonomi berkelanjutan.</p>
+                </div>
+
+                <div class="pjbl-steps-grid">
+                    <div class="pjbl-step-card hidden">
+                        <span class="step-num">Tahap 1</span>
+                        <h4>Eksplorasi Masalah Lokal</h4>
+                        <p style="font-size: 0.92rem; text-align: justify;">Melakukan observasi lapangan singkat pada satu objek UMKM, pasar tradisional, pertanian, atau pengelolaan sampah rumah tangga di sekitar Metro/Lampung.</p>
+                    </div>
+                    <div class="pjbl-step-card hidden">
+                        <span class="step-num">Tahap 2</span>
+                        <h4>Analisis Kritis</h4>
+                        <p style="font-size: 0.92rem; text-align: justify;">Menganalisis ketimpangan aspek ekonomi, sosial, dan lingkungan yang ditemukan di lokasi observasi menggunakan kerangka indikator berpikir kritis.</p>
+                    </div>
+                    <div class="pjbl-step-card hidden">
+                        <span class="step-num">Tahap 3</span>
+                        <h4>Perancangan Solusi Berkelanjutan</h4>
+                        <p style="font-size: 0.92rem; text-align: justify;">Menyusun rancangan model solusi (misalnya: desain kemasan ramah lingkungan untuk UMKM lokal, skema pengolahan limbah organik menjadi pupuk/pakan, atau kampanye distribusi rantai pasok pendek).</p>
+                    </div>
+                    <div class="pjbl-step-card hidden">
+                        <span class="step-num">Tahap 4</span>
+                        <h4>Publikasi &amp; Refleksi</h4>
+                        <p style="font-size: 0.92rem; text-align: justify;">Menyusun poster infografis dan ringkasan proposal proyek (maksimal 3 halaman), lalu mengunggahnya melalui tautan pengumpulan proyek pada platform EcoLearn untuk dipresentasikan dan ditanggapi kelompok lain.</p>
+                    </div>
+                </div>
+
+                <div class="submission-box hidden">
+                    <h3 style="color: var(--primary-color); margin-bottom: 0.5rem;"><i class="fas fa-upload"></i> Pengumpulan Proyek Kelompok (EcoLearn)</h3>
+                    <p style="font-size: 0.92rem; color: var(--secondary-color); margin-bottom: 1.2rem;">Lengkapi tautan poster infografis dan ringkasan proposal proyek (maksimal 3 halaman) kelompok Anda untuk dipublikasikan pada daftar proyek kelas.</p>
+                    <form id="pjbl-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="pjbl-kelompok">Nama Kelompok &amp; Anggota (3–4 Orang)</label>
+                                <input type="text" id="pjbl-kelompok" placeholder="Contoh: Kelompok 1 - Budi, Sari, Raka, Dina" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="pjbl-lokasi">Lokasi &amp; Fokus Aktivitas Ekonomi</label>
+                                <input type="text" id="pjbl-lokasi" placeholder="Contoh: Kota Metro - Konsumsi & Sampah Kuliner" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="pjbl-judul">Judul Proyek Solusi Berkelanjutan</label>
+                                <input type="text" id="pjbl-judul" placeholder="Contoh: Kemasan Daun Pisang & Maggotisasi Sisa Pangan" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="pjbl-link">Tautan Poster Infografis &amp; Proposal (Maks. 3 Halaman)</label>
+                                <input type="url" id="pjbl-link" placeholder="https://drive.google.com/... atau tautan publikasi" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="pjbl-ringkasan">Ringkasan Solusi &amp; Refleksi</label>
+                            <textarea id="pjbl-ringkasan" rows="3" placeholder="Tuliskan ringkasan temuan lapangan dan rencana solusi berkelanjutan..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Kirim Proyek Kelompok</button>
+                    </form>
+
+                    <div id="pjbl-submissions-list" class="submission-list"></div>
+                </div>
+            </div>
+        </section>
+
         <section id="kuis">
             <div class="container">
                 <h2 class="section-title hidden">Tes Pemahamanmu</h2>
@@ -1684,7 +2019,6 @@
         </div>
     </footer>
     <script>
-        // --- MODAL & TAB LOGIC ---
         function openModal(modalId) {
             document.getElementById(modalId).style.display = 'block';
             const firstTabBtn = document.querySelector(`#${modalId} .tab-btn`);
@@ -1710,14 +2044,93 @@
             document.getElementById(tabName).classList.add('active');
             evt.currentTarget.classList.add('active');
         }
-        // --- EVENT LISTENER SAAT DOKUMEN SIAP ---
+
+        function openCaseTab(evt, caseId) {
+            document.querySelectorAll('.case-panel').forEach(panel => panel.classList.remove('active'));
+            document.querySelectorAll('.case-tab-btn').forEach(btn => btn.classList.remove('active'));
+            document.getElementById(caseId).classList.add('active');
+            evt.currentTarget.classList.add('active');
+        }
+
+        function saveCaseNotes(storageKey, fieldIds, statusId) {
+            const data = {};
+            fieldIds.forEach(id => {
+                const el = document.getElementById(id);
+                if (el) data[id] = el.value;
+            });
+            localStorage.setItem('ecolearn_' + storageKey, JSON.stringify(data));
+            const statusEl = document.getElementById(statusId);
+            if (statusEl) {
+                statusEl.textContent = 'Catatan tersimpan di browser.';
+                setTimeout(() => { statusEl.textContent = ''; }, 3000);
+            }
+        }
+
+        function loadCaseNotes() {
+            const configs = [
+                { key: 'kasus-1', ids: ['k1-q1','k1-q2','k1-q3','k1-q4'] },
+                { key: 'kasus-2', ids: ['k2-q1','k2-q2','k2-q3'] }
+            ];
+            configs.forEach(cfg => {
+                const raw = localStorage.getItem('ecolearn_' + cfg.key);
+                if (!raw) return;
+                try {
+                    const parsed = JSON.parse(raw);
+                    cfg.ids.forEach(id => {
+                        const el = document.getElementById(id);
+                        if (el && parsed[id]) el.value = parsed[id];
+                    });
+                } catch (e) {}
+            });
+        }
+
+        function renderPjblSubmissions() {
+            const listEl = document.getElementById('pjbl-submissions-list');
+            if (!listEl) return;
+            const raw = localStorage.getItem('ecolearn_pjbl_submissions');
+            const items = raw ? JSON.parse(raw) : [];
+            if (!items.length) {
+                listEl.innerHTML = '';
+                return;
+            }
+            listEl.innerHTML = items.map(item => `
+                <div class="submission-item">
+                    <strong>${item.judul}</strong> — <span style="color: var(--primary-color); font-weight: 600;">${item.kelompok}</span> (${item.lokasi})
+                    <p style="margin: 0.4rem 0; font-size: 0.92rem; text-align: justify;">${item.ringkasan}</p>
+                    <a href="${item.link}" target="_blank" rel="noopener noreferrer" style="font-size: 0.88rem; color: var(--primary-color); font-weight: 600;">Buka Poster &amp; Proposal <i class="fas fa-external-link-alt"></i></a>
+                </div>
+            `).join('');
+        }
+
         document.addEventListener('DOMContentLoaded', () => {
+            loadCaseNotes();
+            renderPjblSubmissions();
+
+            const pjblForm = document.getElementById('pjbl-form');
+            if (pjblForm) {
+                pjblForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const entry = {
+                        kelompok: document.getElementById('pjbl-kelompok').value.trim(),
+                        lokasi: document.getElementById('pjbl-lokasi').value.trim(),
+                        judul: document.getElementById('pjbl-judul').value.trim(),
+                        link: document.getElementById('pjbl-link').value.trim(),
+                        ringkasan: document.getElementById('pjbl-ringkasan').value.trim()
+                    };
+                    const raw = localStorage.getItem('ecolearn_pjbl_submissions');
+                    const items = raw ? JSON.parse(raw) : [];
+                    items.unshift(entry);
+                    localStorage.setItem('ecolearn_pjbl_submissions', JSON.stringify(items));
+                    pjblForm.reset();
+                    renderPjblSubmissions();
+                });
+            }
+
             window.onclick = function(event) {
                 if (event.target.classList.contains('modal')) {
                     event.target.style.display = 'none';
                 }
             }
-            // --- ANIMASI SAAT SCROLL (INTERSECTION OBSERVER) ---
             const hiddenElements = document.querySelectorAll('.hidden');
             const observer = new IntersectionObserver((entries) => {
                 entries.forEach(entry => {
@@ -1730,7 +2143,6 @@
                 threshold: 0.1
             });
             hiddenElements.forEach(el => observer.observe(el));
-            // --- MOUSE TRACKING EFFECT ---
             const heroSection = document.getElementById('beranda');
             const mouseTrail = document.createElement('div');
             mouseTrail.classList.add('mouse-trail');
@@ -1754,7 +2166,6 @@
             heroSection.addEventListener('mouseenter', () => {
                 mouseTrail.style.opacity = '1';
             });
-            // --- TYPING EFFECT FOR HERO TITLE ---
             const heroTitle = document.querySelector('.hero-text h1');
             const text = heroTitle.innerHTML;
             heroTitle.innerHTML = '';
@@ -1767,7 +2178,6 @@
                 }
             }
             setTimeout(typeWriter, 500);
-            // --- LOGIKA KUIS ---
             const quizData = [
     { 
         question: "Sebuah pabrik tekstil mengklaim telah menerapkan produksi berkelanjutan, tetapi data menunjukkan penggunaan air meningkat 40% dalam 1 tahun. Evaluasi klaim tersebut!", 
@@ -2001,12 +2411,10 @@
         quizQuestion.style.display = 'none';
         quizResults.style.display = 'block';
         
-        // Hitung nilai akhir dalam skala 100
         const finalPercentage = Math.round((score / quizData.length) * 100);
         finalScore.textContent = finalPercentage;
         
         let message = '';
-        // Ubah variabel pengecekan di bawah ini menggunakan finalPercentage, bukan score
         if (finalPercentage >= 90) {
             message = "Luar biasa! Kamu sudah menguasai materi ekonomi berkelanjutan dengan sangat baik! 🎉";
         } else if (finalPercentage >= 70) {
