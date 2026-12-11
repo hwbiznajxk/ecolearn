@@ -708,19 +708,29 @@
             color: var(--dark-color);
             margin-bottom: 0.5rem;
         }
+        .prompt-box input,
         .prompt-box textarea {
             width: 100%;
-            min-height: 85px;
             padding: 0.75rem;
             border: 1px solid #ced4da;
             border-radius: 8px;
             font-family: var(--font-body);
             font-size: 0.95rem;
+        }
+        .prompt-box textarea {
+            min-height: 85px;
             resize: vertical;
         }
+        .prompt-box input:focus,
         .prompt-box textarea:focus {
             outline: none;
             border-color: var(--primary-color);
+        }
+        .identity-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1rem;
+            margin-top: 0.5rem;
         }
 
         #proyek {
@@ -1813,6 +1823,24 @@
                     <h4 style="margin-top: 1.5rem;">Pertanyaan Pemantik Analisis Kritis</h4>
 
                     <div class="prompt-box">
+                        <label>Identitas Mahasiswa</label>
+                        <div class="identity-grid">
+                            <div>
+                                <label for="k1-nama" style="font-size: 0.88rem; font-weight: 500;">Nama Lengkap</label>
+                                <input type="text" id="k1-nama" placeholder="Masukkan nama lengkap..." required>
+                            </div>
+                            <div>
+                                <label for="k1-npm" style="font-size: 0.88rem; font-weight: 500;">NPM</label>
+                                <input type="text" id="k1-npm" placeholder="Masukkan NPM..." required>
+                            </div>
+                            <div>
+                                <label for="k1-angkatan" style="font-size: 0.88rem; font-weight: 500;">Tahun Angkatan</label>
+                                <input type="text" id="k1-angkatan" placeholder="Contoh: 2024" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="prompt-box">
                         <label for="k1-q1">1. Interpretasi &amp; Analisis: Identifikasilah konflik kepentingan antara pilar ekonomi, sosial, dan lingkungan yang terjadi pada kasus agroindustri singkong di Lampung tersebut!</label>
                         <textarea id="k1-q1" placeholder="Tulis analisis konflik kepentingan ekonomi, sosial, dan lingkungan di sini..."></textarea>
                     </div>
@@ -1829,7 +1857,7 @@
                         <textarea id="k1-q4" placeholder="Rumuskan solusi ekonomi sirkular yang aplikatif..."></textarea>
                     </div>
                     <div style="margin-top: 1.2rem; display: flex; gap: 1rem; align-items: center; flex-wrap: wrap;">
-                        <button type="button" class="btn btn-primary" onclick="saveCaseNotes('kasus-1', ['k1-q1','k1-q2','k1-q3','k1-q4'], 'status-k1')">Simpan Catatan Analisis</button>
+                        <button type="button" class="btn btn-primary" onclick="saveCaseNotes('kasus-1', ['k1-nama','k1-npm','k1-angkatan','k1-q1','k1-q2','k1-q3','k1-q4'], 'status-k1')">Simpan &amp; Kirim Jawaban Studi Kasus 1</button>
                         <span id="status-k1" style="font-size: 0.9rem; color: var(--success-color); font-weight: 600;"></span>
                     </div>
                 </div>
@@ -1839,6 +1867,24 @@
                     <p style="text-align: justify;">Pasar kuliner berbasis komunitas seperti Pasar Yosomulyo Pelangi (Payungi) serta pusat perdagangan di Kota Metro berhasil menggerakkan ekonomi warga lokal melalui pemberdayaan UMKM kuliner, kerajinan, dan wisata edukasi. Meskipun demikian, meningkatnya kunjungan wisatawan dan transaksi harian turut memicu lonjakan timbulan sampah kemasan makanan sekali pakai dan sisa organik. Jika tidak dikelola melalui rantai pasok hijau (<em>green supply chain</em>) dan kesadaran konsumsi berkelanjutan, daya tarik wisata dan kebersihan lingkungan kota berisiko menurun dalam jangka panjang.</p>
 
                     <h4 style="margin-top: 1.5rem;">Pertanyaan Pemantik Analisis Kritis</h4>
+
+                    <div class="prompt-box">
+                        <label>Identitas Mahasiswa</label>
+                        <div class="identity-grid">
+                            <div>
+                                <label for="k2-nama" style="font-size: 0.88rem; font-weight: 500;">Nama Lengkap</label>
+                                <input type="text" id="k2-nama" placeholder="Masukkan nama lengkap..." required>
+                            </div>
+                            <div>
+                                <label for="k2-npm" style="font-size: 0.88rem; font-weight: 500;">NPM</label>
+                                <input type="text" id="k2-npm" placeholder="Masukkan NPM..." required>
+                            </div>
+                            <div>
+                                <label for="k2-angkatan" style="font-size: 0.88rem; font-weight: 500;">Tahun Angkatan</label>
+                                <input type="text" id="k2-angkatan" placeholder="Contoh: 2024" required>
+                            </div>
+                        </div>
+                    </div>
 
                     <div class="prompt-box">
                         <label for="k2-q1">1. Analisis Faktor: Faktor internal dan eksternal apa saja yang menyebabkan produsen maupun konsumen masih bergantung pada kemasan sekali pakai di pusat kuliner lokal?</label>
@@ -1853,7 +1899,7 @@
                         <textarea id="k2-q3" placeholder="Rancang skema kolaborasi pengelola pasar, UMKM, dan komunitas sampah..."></textarea>
                     </div>
                     <div style="margin-top: 1.2rem; display: flex; gap: 1rem; align-items: center; flex-wrap: wrap;">
-                        <button type="button" class="btn btn-primary" onclick="saveCaseNotes('kasus-2', ['k2-q1','k2-q2','k2-q3'], 'status-k2')">Simpan Catatan Analisis</button>
+                        <button type="button" class="btn btn-primary" onclick="saveCaseNotes('kasus-2', ['k2-nama','k2-npm','k2-angkatan','k2-q1','k2-q2','k2-q3'], 'status-k2')">Simpan &amp; Kirim Jawaban Studi Kasus 2</button>
                         <span id="status-k2" style="font-size: 0.9rem; color: var(--success-color); font-weight: 600;"></span>
                     </div>
                 </div>
@@ -2019,6 +2065,7 @@
         </div>
     </footer>
     <script>
+        // --- MODAL & TAB LOGIC ---
         function openModal(modalId) {
             document.getElementById(modalId).style.display = 'block';
             const firstTabBtn = document.querySelector(`#${modalId} .tab-btn`);
@@ -2045,6 +2092,18 @@
             evt.currentTarget.classList.add('active');
         }
 
+        // --- STUDI KASUS TAB & CATATAN + GOOGLE SPREADSHEET ---
+        const CASE_ENDPOINTS = {
+            'kasus-1': {
+                deploymentId: 'AKfycbwj50-vbkjuYAD9nfHmqSgDkcGzXWT449H3D1-nhTPk',
+                webAppUrl: 'https://script.google.com/macros/s/AKfycbwj50-vbkjuYAD9nfHmqSgDkcGzXWT449H3D1-nhTPk/dev'
+            },
+            'kasus-2': {
+                deploymentId: 'AKfycbw4e7MJrR4bJbGao48iTzLBhJwA24wmMQ7MORFSwoX_',
+                webAppUrl: 'https://script.google.com/macros/s/AKfycbw4e7MJrR4bJbGao48iTzLBhJwA24wmMQ7MORFSwoX_/dev'
+            }
+        };
+
         function openCaseTab(evt, caseId) {
             document.querySelectorAll('.case-panel').forEach(panel => panel.classList.remove('active'));
             document.querySelectorAll('.case-tab-btn').forEach(btn => btn.classList.remove('active'));
@@ -2052,24 +2111,84 @@
             evt.currentTarget.classList.add('active');
         }
 
-        function saveCaseNotes(storageKey, fieldIds, statusId) {
+        async function saveCaseNotes(storageKey, fieldIds, statusId) {
             const data = {};
             fieldIds.forEach(id => {
                 const el = document.getElementById(id);
-                if (el) data[id] = el.value;
+                if (el) data[id] = el.value.trim();
             });
             localStorage.setItem('ecolearn_' + storageKey, JSON.stringify(data));
+
             const statusEl = document.getElementById(statusId);
+            const prefix = storageKey === 'kasus-1' ? 'k1' : 'k2';
+            const nama = data[`${prefix}-nama`] || '';
+            const npm = data[`${prefix}-npm`] || '';
+            const tahunAngkatan = data[`${prefix}-angkatan`] || '';
+
+            if (!nama || !npm || !tahunAngkatan) {
+                if (statusEl) {
+                    statusEl.style.color = 'var(--danger-color)';
+                    statusEl.textContent = 'Mohon lengkapi Nama, NPM, dan Tahun Angkatan terlebih dahulu.';
+                    setTimeout(() => { statusEl.textContent = ''; }, 4000);
+                }
+                return;
+            }
+
+            const endpoint = CASE_ENDPOINTS[storageKey];
+            const payload = {
+                deploymentId: endpoint ? endpoint.deploymentId : '',
+                studiKasus: storageKey === 'kasus-1' ? 'Studi Kasus 1' : 'Studi Kasus 2',
+                nama: nama,
+                npm: npm,
+                tahunAngkatan: tahunAngkatan,
+                waktuKirim: new Date().toISOString()
+            };
+
+            if (storageKey === 'kasus-1') {
+                payload.jawaban1 = data['k1-q1'] || '';
+                payload.jawaban2 = data['k1-q2'] || '';
+                payload.jawaban3 = data['k1-q3'] || '';
+                payload.jawaban4 = data['k1-q4'] || '';
+            } else {
+                payload.jawaban1 = data['k2-q1'] || '';
+                payload.jawaban2 = data['k2-q2'] || '';
+                payload.jawaban3 = data['k2-q3'] || '';
+            }
+
             if (statusEl) {
-                statusEl.textContent = 'Catatan tersimpan di browser.';
-                setTimeout(() => { statusEl.textContent = ''; }, 3000);
+                statusEl.style.color = 'var(--primary-color)';
+                statusEl.textContent = 'Menyimpan dan mengirim ke Google Spreadsheet...';
+            }
+
+            try {
+                if (endpoint && endpoint.webAppUrl) {
+                    await fetch(endpoint.webAppUrl, {
+                        method: 'POST',
+                        mode: 'no-cors',
+                        headers: {
+                            'Content-Type': 'text/plain;charset=utf-8'
+                        },
+                        body: JSON.stringify(payload)
+                    });
+                }
+                if (statusEl) {
+                    statusEl.style.color = 'var(--success-color)';
+                    statusEl.textContent = 'Jawaban berhasil disimpan & dikirim ke Google Spreadsheet.';
+                    setTimeout(() => { statusEl.textContent = ''; }, 4000);
+                }
+            } catch (err) {
+                if (statusEl) {
+                    statusEl.style.color = 'var(--danger-color)';
+                    statusEl.textContent = 'Tersimpan di browser, namun gagal mengirim ke Google Spreadsheet.';
+                    setTimeout(() => { statusEl.textContent = ''; }, 4000);
+                }
             }
         }
 
         function loadCaseNotes() {
             const configs = [
-                { key: 'kasus-1', ids: ['k1-q1','k1-q2','k1-q3','k1-q4'] },
-                { key: 'kasus-2', ids: ['k2-q1','k2-q2','k2-q3'] }
+                { key: 'kasus-1', ids: ['k1-nama','k1-npm','k1-angkatan','k1-q1','k1-q2','k1-q3','k1-q4'] },
+                { key: 'kasus-2', ids: ['k2-nama','k2-npm','k2-angkatan','k2-q1','k2-q2','k2-q3'] }
             ];
             configs.forEach(cfg => {
                 const raw = localStorage.getItem('ecolearn_' + cfg.key);
@@ -2084,6 +2203,7 @@
             });
         }
 
+        // --- PENGUMPULAN PROYEK PjBL ---
         function renderPjblSubmissions() {
             const listEl = document.getElementById('pjbl-submissions-list');
             if (!listEl) return;
@@ -2102,6 +2222,7 @@
             `).join('');
         }
 
+        // --- EVENT LISTENER SAAT DOKUMEN SIAP ---
         document.addEventListener('DOMContentLoaded', () => {
             loadCaseNotes();
             renderPjblSubmissions();
@@ -2131,6 +2252,7 @@
                     event.target.style.display = 'none';
                 }
             }
+            // --- ANIMASI SAAT SCROLL (INTERSECTION OBSERVER) ---
             const hiddenElements = document.querySelectorAll('.hidden');
             const observer = new IntersectionObserver((entries) => {
                 entries.forEach(entry => {
@@ -2143,6 +2265,7 @@
                 threshold: 0.1
             });
             hiddenElements.forEach(el => observer.observe(el));
+            // --- MOUSE TRACKING EFFECT ---
             const heroSection = document.getElementById('beranda');
             const mouseTrail = document.createElement('div');
             mouseTrail.classList.add('mouse-trail');
@@ -2166,6 +2289,7 @@
             heroSection.addEventListener('mouseenter', () => {
                 mouseTrail.style.opacity = '1';
             });
+            // --- TYPING EFFECT FOR HERO TITLE ---
             const heroTitle = document.querySelector('.hero-text h1');
             const text = heroTitle.innerHTML;
             heroTitle.innerHTML = '';
@@ -2178,6 +2302,7 @@
                 }
             }
             setTimeout(typeWriter, 500);
+            // --- LOGIKA KUIS ---
             const quizData = [
     { 
         question: "Sebuah pabrik tekstil mengklaim telah menerapkan produksi berkelanjutan, tetapi data menunjukkan penggunaan air meningkat 40% dalam 1 tahun. Evaluasi klaim tersebut!", 
@@ -2411,10 +2536,12 @@
         quizQuestion.style.display = 'none';
         quizResults.style.display = 'block';
         
+        // Hitung nilai akhir dalam skala 100
         const finalPercentage = Math.round((score / quizData.length) * 100);
         finalScore.textContent = finalPercentage;
         
         let message = '';
+        // Ubah variabel pengecekan di bawah ini menggunakan finalPercentage, bukan score
         if (finalPercentage >= 90) {
             message = "Luar biasa! Kamu sudah menguasai materi ekonomi berkelanjutan dengan sangat baik! 🎉";
         } else if (finalPercentage >= 70) {
