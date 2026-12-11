@@ -2065,7 +2065,6 @@
         </div>
     </footer>
     <script>
-        // --- MODAL & TAB LOGIC ---
         function openModal(modalId) {
             document.getElementById(modalId).style.display = 'block';
             const firstTabBtn = document.querySelector(`#${modalId} .tab-btn`);
@@ -2092,8 +2091,7 @@
             evt.currentTarget.classList.add('active');
         }
 
-        // --- STUDI KASUS TAB & CATATAN + GOOGLE SPREADSHEET ---
-        const CASE_ENDPOINTS = {
+            const CASE_ENDPOINTS = {
             'kasus-1': {
                 deploymentId: 'AKfycbyPjhR-zcksR0DQWzs92OICs0pPnlbIlwc_t-k0xb7xeQdAyJSGBNlpuW9FM5TIYCe7kQ',
                 webAppUrl: 'https://script.google.com/macros/s/AKfycbyPjhR-zcksR0DQWzs92OICs0pPnlbIlwc_t-k0xb7xeQdAyJSGBNlpuW9FM5TIYCe7kQ/exec'
@@ -2203,8 +2201,7 @@
             });
         }
 
-        // --- PENGUMPULAN PROYEK PjBL ---
-        function renderPjblSubmissions() {
+            function renderPjblSubmissions() {
             const listEl = document.getElementById('pjbl-submissions-list');
             if (!listEl) return;
             const raw = localStorage.getItem('ecolearn_pjbl_submissions');
@@ -2222,7 +2219,6 @@
             `).join('');
         }
 
-        // --- EVENT LISTENER SAAT DOKUMEN SIAP ---
         document.addEventListener('DOMContentLoaded', () => {
             loadCaseNotes();
             renderPjblSubmissions();
@@ -2252,7 +2248,6 @@
                     event.target.style.display = 'none';
                 }
             }
-            // --- ANIMASI SAAT SCROLL (INTERSECTION OBSERVER) ---
             const hiddenElements = document.querySelectorAll('.hidden');
             const observer = new IntersectionObserver((entries) => {
                 entries.forEach(entry => {
@@ -2265,7 +2260,6 @@
                 threshold: 0.1
             });
             hiddenElements.forEach(el => observer.observe(el));
-            // --- MOUSE TRACKING EFFECT ---
             const heroSection = document.getElementById('beranda');
             const mouseTrail = document.createElement('div');
             mouseTrail.classList.add('mouse-trail');
@@ -2289,7 +2283,6 @@
             heroSection.addEventListener('mouseenter', () => {
                 mouseTrail.style.opacity = '1';
             });
-            // --- TYPING EFFECT FOR HERO TITLE ---
             const heroTitle = document.querySelector('.hero-text h1');
             const text = heroTitle.innerHTML;
             heroTitle.innerHTML = '';
@@ -2302,7 +2295,6 @@
                 }
             }
             setTimeout(typeWriter, 500);
-            // --- LOGIKA KUIS ---
             const quizData = [
     { 
         question: "Sebuah pabrik tekstil mengklaim telah menerapkan produksi berkelanjutan, tetapi data menunjukkan penggunaan air meningkat 40% dalam 1 tahun. Evaluasi klaim tersebut!", 
@@ -2536,12 +2528,10 @@
         quizQuestion.style.display = 'none';
         quizResults.style.display = 'block';
         
-        // Hitung nilai akhir dalam skala 100
         const finalPercentage = Math.round((score / quizData.length) * 100);
         finalScore.textContent = finalPercentage;
         
         let message = '';
-        // Ubah variabel pengecekan di bawah ini menggunakan finalPercentage, bukan score
         if (finalPercentage >= 90) {
             message = "Luar biasa! Kamu sudah menguasai materi ekonomi berkelanjutan dengan sangat baik! 🎉";
         } else if (finalPercentage >= 70) {
